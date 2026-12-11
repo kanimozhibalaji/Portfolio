@@ -28,7 +28,7 @@ export default function Home() {
           <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">{profile.summary}</p>
           <div className="mt-9 flex flex-wrap gap-4">
             <a href="#projects" className="primary-button">Explore Projects <ArrowUpRight size={18} /></a>
-            <a href={profile.resumePath} download className="secondary-button"><Download size={17} /> Download Resume</a>
+            <a  href={`${import.meta.env.BASE_URL}Resume_Kanimozhi_2026.pdf`} download={"Resume_Kanimozhi_2026.pdf"} className="secondary-button"><Download size={17} /> Download Resume</a>
           </div>
           <div className="mt-9 flex items-center gap-3">
             <a className="social-button" href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={19} /></a>

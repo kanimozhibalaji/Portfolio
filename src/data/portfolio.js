@@ -10,7 +10,7 @@ export const profile = {
     "I build responsive, user-focused web applications and explore mobile and AI-enabled product experiences. My core strengths are React.js, JavaScript, modern frontend development and API integration.",
   about:
     "I'm a software engineer with approximately five years of professional experience in frontend development. I enjoy turning product requirements into clear, accessible interfaces, building reusable components and continuously learning technologies that help solve practical problems.",
-  resumePath: "/Kanimozhi-Resume.pdf"
+  resumePath: "/Resume_Kanimozhi_2026.pdf"
 };
 
 export const skills = [
